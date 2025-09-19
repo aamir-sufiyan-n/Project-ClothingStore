@@ -1,0 +1,557 @@
+{
+  "users": [
+    {
+      "id": "5502",
+      "name": "Aamir",
+      "email": "a@gmail.com",
+      "password": "12345",
+      "role": "user",
+      "wishlist": [
+        {
+          "id": "5",
+          "description": "windbreaker",
+          "price": 2999,
+          "offerprice": 0,
+          "image": "https://image.hm.com/assets/hm/e6/b0/e6b0b799748ce1b3f999fe7a836259e594422f27.jpg?imwidth=1260",
+          "imagetwo": "https://image.hm.com/assets/hm/e3/59/e3593edd89fb726a57bf15764e7f20b03eb69a6b.jpg?imwidth=1260",
+          "imagethree": "https://image.hm.com/assets/hm/e6/b0/e6b0b799748ce1b3f999fe7a836259e594422f27.jpg?imwidth=1260",
+          "gender": "unisex",
+          "category": "jacket",
+          "sizes": [
+            "M",
+            "L",
+            "XS",
+            "S"
+          ]
+        },
+        {
+          "id": "4",
+          "description": " printed windbreaker",
+          "price": 2799,
+          "offerprice": 0,
+          "image": "https://image.hm.com/assets/hm/4f/0f/4f0f0a8733810ae317bd52e4dafe6d5a2eb35748.jpg?imwidth=1260",
+          "imagetwo": "https://image.hm.com/assets/hm/8e/17/8e1748f051fb82e2a858e16ac38a69397b438f3e.jpg?imwidth=1260",
+          "imagethree": "https://image.hm.com/assets/hm/4a/73/4a738ccca4097983b6ed9ae0f30b0e957b8afa7e.jpg?imwidth=1260",
+          "gender": "unisex",
+          "category": "jacket",
+          "sizes": [
+            "M",
+            "L",
+            "S"
+          ]
+        },
+        {
+          "id": "6",
+          "description": "Long-sleeved cotton shirt",
+          "price": 899,
+          "offerprice": 0,
+          "image": "https://image.hm.com/assets/hm/73/fe/73fee321d0bb35d79f034e0c5e38a1c385c07198.jpg?imwidth=1260",
+          "imagetwo": "https://image.hm.com/assets/hm/39/c5/39c5f37341904df98be4ac050e4c2cb539f12195.jpg?imwidth=1260",
+          "imagethree": "https://image.hm.com/assets/hm/41/0b/410b7fb8ca6858b1b7d924bd3acc84003076c9c1.jpg?imwidth=1260",
+          "gender": "men",
+          "category": "shirt",
+          "sizes": [
+            "M",
+            "L",
+            "XS",
+            "S"
+          ]
+        }
+      ],
+      "cart": [
+        {
+          "id": "2",
+          "description": "blue boxy shirt",
+          "price": 1299,
+          "offerprice": 999,
+          "image": "https://image.hm.com/assets/hm/c0/84/c084006c3f13567c8348e3ec9d380de23e9ffb46.jpg?imwidth=1260",
+          "imagetwo": "https://image.hm.com/assets/hm/46/31/463141a531a9d3973c195dbec8db604926a52b18.jpg?imwidth=1260",
+          "imagethree": "https://image.hm.com/assets/hm/1c/8f/1c8fd36b95df8f72f7adf65520aa077c2cfbf343.jpg?imwidth=1260",
+          "title": "A bold, avant-garde boxy-fit shirt in light blue, featuring five asymmetrical sleeves for a statement-making look that blends streetwear edge with runway flair",
+          "category": "shirt",
+          "sizes": [
+            "M",
+            "L",
+            "XL",
+            "S"
+          ],
+          "quantity": 2
+        }
+      ],
+      "user details": {
+        "name": "Aamir",
+        "phone": "1234567899",
+        "country": "India",
+        "state": "kerala",
+        "district": "",
+        "address": "Edappally, Kochi, Ernakulam, Kerala 682021",
+        "payment": "upi",
+        "Date": "9/18/2025",
+        "Time": "3:33:25 PM"
+      },
+      "orders": [
+        {
+          "id": "5",
+          "description": "windbreaker",
+          "price": 2999,
+          "offerprice": 0,
+          "image": "https://image.hm.com/assets/hm/e6/b0/e6b0b799748ce1b3f999fe7a836259e594422f27.jpg?imwidth=1260",
+          "imagetwo": "https://image.hm.com/assets/hm/e3/59/e3593edd89fb726a57bf15764e7f20b03eb69a6b.jpg?imwidth=1260",
+          "imagethree": "https://image.hm.com/assets/hm/e6/b0/e6b0b799748ce1b3f999fe7a836259e594422f27.jpg?imwidth=1260",
+          "gender": "unisex",
+          "category": "jacket",
+          "sizes": [
+            "M",
+            "L",
+            "XS",
+            "S"
+          ],
+          "quantity": 1,
+          "date": "9/18/2025",
+          "time": "3:33:43 PM",
+          "status": "pending"
+        },
+        {
+          "id": "2",
+          "description": "blue boxy shirt",
+          "price": 1299,
+          "offerprice": 999,
+          "image": "https://image.hm.com/assets/hm/c0/84/c084006c3f13567c8348e3ec9d380de23e9ffb46.jpg?imwidth=1260",
+          "imagetwo": "https://image.hm.com/assets/hm/46/31/463141a531a9d3973c195dbec8db604926a52b18.jpg?imwidth=1260",
+          "imagethree": "https://image.hm.com/assets/hm/1c/8f/1c8fd36b95df8f72f7adf65520aa077c2cfbf343.jpg?imwidth=1260",
+          "title": "A bold, avant-garde boxy-fit shirt in light blue, featuring five asymmetrical sleeves for a statement-making look that blends streetwear edge with runway flair",
+          "category": "shirt",
+          "sizes": [
+            "M",
+            "L",
+            "XL",
+            "S"
+          ],
+          "quantity": 1,
+          "date": "9/18/2025",
+          "time": "3:33:43 PM",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5eb2",
+      "name": "Aamir Sufiyan N",
+      "email": "admin@gmail.com",
+      "password": "098765",
+      "role": "admin"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "description": "flowing boxy shirt",
+      "price": 1499,
+      "offerprice": 999,
+      "imagetwo": "https://static.zara.net/assets/public/6fd3/3dfe/d448448281cf/b4ecf6f2dfd1/06637167250-e2/06637167250-e2.jpg?ts=1756127177213&w=750",
+      "imagethree": "https://static.zara.net/assets/public/709d/7486/e5b4460797b0/8e82d72083d4/06637167250-a1/06637167250-a1.jpg?ts=1756280343714&w=1125",
+      "image": "https://static.zara.net/assets/public/6613/9f72/5fef4e0bae1d/e163552f776b/06637167250-e1/06637167250-e1.jpg?ts=1756127177565&w=750",
+      "gender": "unisex",
+      "title": "A breezy, boxy-fit unisex shirt perfect for summer outings, casual hangouts, or layering up for a laid-back party look.",
+      "category": "shirt",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "2",
+      "description": "blue boxy shirt",
+      "price": 1299,
+      "offerprice": 999,
+      "image": "https://image.hm.com/assets/hm/c0/84/c084006c3f13567c8348e3ec9d380de23e9ffb46.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/46/31/463141a531a9d3973c195dbec8db604926a52b18.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/1c/8f/1c8fd36b95df8f72f7adf65520aa077c2cfbf343.jpg?imwidth=1260",
+      "title": "A bold, avant-garde boxy-fit shirt in light blue, featuring five asymmetrical sleeves for a statement-making look that blends streetwear edge with runway flair",
+      "category": "shirt",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "S"
+      ]
+    },
+    {
+      "id": "3",
+      "description": "Flared leggings",
+      "price": 2999,
+      "offerprice": 0,
+      "image": "https://image.hm.com/assets/hm/3a/d1/3ad1bae18d45109b2b19159677314bec11b167cd.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/be/d7/bed75b84a05b297c8ca0ffdd603e323825986eba.jpg?imwidth=2160",
+      "imagethree": "https://image.hm.com/assets/hm/95/ea/95eaf8d9c0913d25368d2a2d20703c0efa3d9f4f.jpg?imwidth=1260",
+      "gender": "women",
+      "category": "pants",
+      "sizes": [
+        "M",
+        "L",
+        "XS",
+        "S"
+      ]
+    },
+    {
+      "id": "4",
+      "description": " printed windbreaker",
+      "price": 2799,
+      "offerprice": 0,
+      "image": "https://image.hm.com/assets/hm/4f/0f/4f0f0a8733810ae317bd52e4dafe6d5a2eb35748.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/8e/17/8e1748f051fb82e2a858e16ac38a69397b438f3e.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/4a/73/4a738ccca4097983b6ed9ae0f30b0e957b8afa7e.jpg?imwidth=1260",
+      "gender": "unisex",
+      "category": "jacket",
+      "sizes": [
+        "M",
+        "L",
+        "S"
+      ]
+    },
+    {
+      "id": "5",
+      "description": "windbreaker",
+      "price": 2999,
+      "offerprice": 0,
+      "image": "https://image.hm.com/assets/hm/e6/b0/e6b0b799748ce1b3f999fe7a836259e594422f27.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/e3/59/e3593edd89fb726a57bf15764e7f20b03eb69a6b.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/e6/b0/e6b0b799748ce1b3f999fe7a836259e594422f27.jpg?imwidth=1260",
+      "gender": "unisex",
+      "category": "jacket",
+      "sizes": [
+        "M",
+        "L",
+        "XS",
+        "S"
+      ]
+    },
+    {
+      "id": "6",
+      "description": "Long-sleeved cotton shirt",
+      "price": 899,
+      "offerprice": 0,
+      "image": "https://image.hm.com/assets/hm/73/fe/73fee321d0bb35d79f034e0c5e38a1c385c07198.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/39/c5/39c5f37341904df98be4ac050e4c2cb539f12195.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/41/0b/410b7fb8ca6858b1b7d924bd3acc84003076c9c1.jpg?imwidth=1260",
+      "gender": "men",
+      "category": "shirt",
+      "sizes": [
+        "M",
+        "L",
+        "XS",
+        "S"
+      ]
+    },
+    {
+      "id": "7",
+      "description": "Denim Jacket",
+      "price": 3499,
+      "offerprice": 2999,
+      "image": "https://image.hm.com/assets/hm/ee/e2/eee238f747baf160799fb41bbf0635452b57fd8b.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/e7/ea/e7eac4121857797a98755c95ac1a7d939284d857.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/b8/7e/b87e959ed88536a6254eabb736494ec553ebe54d.jpg?imwidth=1260",
+      "gender": "women",
+      "category": "jacket",
+      "sizes": [
+        "S",
+        "M",
+        "XL"
+      ]
+    },
+    {
+      "id": "8",
+      "description": "Oversized Hoodie",
+      "price": 1999,
+      "offerprice": 1799,
+      "image": "https://image.hm.com/assets/hm/9e/73/9e7393da96141630c2bb1af6c31592c8355d896c.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/d9/ed/d9eda73402a3ba67ef9dbcb716c85dea687e133a.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/a5/25/a525e4fb93c8ea9afd9d2e41f466e1d1e6032388.jpg?imwidth=1260",
+      "gender": "unisex",
+      "category": "hoodie",
+      "sizes": [
+        "M",
+        "L",
+        "XXL",
+        "S"
+      ]
+    },
+    {
+      "id": "9",
+      "description": "Relaxed Fit T-Shirt",
+      "price": 999,
+      "offerprice": 799,
+      "image": "https://image.hm.com/assets/hm/66/6c/666c07555f5c7df6342efd3e1692b10e4970f0af.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/45/ef/45ef431c7df92122ffdacf160ffd61e4faad1989.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/11/4d/114d32f14d3e7ad3a83464580b8b2ed39b9abb27.jpg?imwidth=1260",
+      "gender": "unisex",
+      "category": "t-shirt",
+      "sizes": [
+        "XS",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "10",
+      "description": "Wide-Leg Trousers",
+      "price": 2599,
+      "offerprice": 0,
+      "image": "https://image.hm.com/assets/hm/f5/01/f5012b03ab483697bded3e66033a19f1907164b3.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/6c/fc/6cfc3187ae185d816ef0cb47dff77d97114ac2a1.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/50/37/5037511de87816c80d1f78221d6431c8c8fbad2a.jpg?imwidth=1260",
+      "gender": "women",
+      "category": "pants",
+      "sizes": [
+        "S",
+        "M",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "11",
+      "description": " slim fit Cotton Shirt",
+      "price": 1499,
+      "offerprice": 1299,
+      "image": "https://image.hm.com/assets/hm/01/63/0163c904cc0cd72f2194faaf087a657b5a8ed3cb.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/2b/d2/2bd2e6e151d70e8c97a3918d8b9211b956e52152.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/2c/0f/2c0f5562ca148ad9a81c2ce4f6e614bddb2ab057.jpg?imwidth=1260",
+      "gender": "men",
+      "category": "shirt",
+      "sizes": [
+        "XS",
+        "L",
+        "M",
+        "XL"
+      ]
+    },
+    {
+      "id": "12",
+      "description": "Loose Fit Oxford shirt",
+      "price": 1499,
+      "offerprice": 1299,
+      "image": "https://image.hm.com/assets/hm/15/21/1521f84ce5febcdea06df9a09bea259f8eb913e5.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/43/c6/43c6c4f0206e84149f6de78c0f7b5f40f8a09615.jpg?imwidth=1260",
+      "gender": "men",
+      "category": "shirt",
+      "sizes": [
+        "XS",
+        "L",
+        "M",
+        "XL"
+      ]
+    },
+    {
+      "id": "13",
+      "description": "Cotton blouson jacket",
+      "price": 2499,
+      "offerprice": 2299,
+      "image": "https://image.hm.com/assets/hm/5c/72/5c721673d4a5aaaf73162e4b0090142ecdea7899.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/d4/32/d4327b51a526cfff1a4ee7611fa880a6ae3001bf.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/90/7b/907bc7280c56a1afbec9b97b2a265a60170e7368.jpg?imwidth=1260",
+      "gender": "men",
+      "category": "jacket",
+      "sizes": [
+        "XS",
+        "L",
+        "M",
+        "XL"
+      ]
+    },
+    {
+      "id": "14",
+      "description": "Slim Fit Denim Jeans",
+      "price": 1999,
+      "offerprice": 1799,
+      "image": "https://image.hm.com/assets/hm/d0/92/d09275ac9d0e4b0f11191122bba18c50f0dee7f4.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/fb/8c/fb8c9cd13d78a0f1c31fffe257a80351dc36ad2a.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/bc/44/bc44e64bacdc54f76a8c162bfb59c7b46389c8a8.jpg?imwidth=1260",
+      "gender": "men",
+      "category": "jeans",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "15",
+      "description": "Oversized Graphic T-Shirt",
+      "price": 1299,
+      "offerprice": 999,
+      "image": "https://static.zara.net/assets/public/0e46/d35d/595140d4b23e/332b356eea79/06224353600-e1/06224353600-e1.jpg?ts=1753360048822&w=750",
+      "imagetwo": "https://static.zara.net/assets/public/9db4/a39e/112d4f7fb435/b1c74b8c3047/06224353600-e2/06224353600-e2.jpg?ts=1753360048768&w=750",
+      "imagethree": "https://static.zara.net/assets/public/e384/f42a/21c94c66a62e/331ca0efb52a/06224353600-a4/06224353600-a4.jpg?ts=1753360977093&w=750",
+      "gender": "unisex",
+      "category": "tshirt",
+      "sizes": [
+        "XS",
+        "M",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "16",
+      "description": "Floral Summer Dress",
+      "price": 2499,
+      "offerprice": 2199,
+      "image": "https://image.hm.com/assets/hm/ac/14/ac14eec13c4fe32ca2b82f8d7b55a36401d9b0bd.jpg?imwidth=1260",
+      "imagetwo": "https://image.hm.com/assets/hm/a1/c6/a1c6f8fa864b9aad853e2110cc69d02086478f6e.jpg?imwidth=1260",
+      "imagethree": "https://image.hm.com/assets/hm/1f/9a/1f9ae88c08394bfd9b9e1001beb51a5dfa9f7c91.jpg?imwidth=1260",
+      "gender": "women",
+      "category": "dress",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "17",
+      "description": "Classic Leather Jacket",
+      "price": 4999,
+      "offerprice": 4599,
+      "image": "https://static.zara.net/assets/public/140c/a062/99ed425a8e96/5dbf1ac07321/04027400800-e1/04027400800-e1.jpg?ts=1756731713598&w=750",
+      "imagetwo": "https://static.zara.net/assets/public/4b51/b470/18e54b2b95e2/64f576dc0ff9/04027400800-e2/04027400800-e2.jpg?ts=1756731713549&w=750",
+      "imagethree": "https://static.zara.net/assets/public/1c07/7b99/18214cbfb81a/a6ea56c75485/04027400800-a2/04027400800-a2.jpg?ts=1756972561074&w=750",
+      "gender": "men",
+      "category": "jacket",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "18",
+      "description": "Kids Hoodie",
+      "price": 1499,
+      "offerprice": 1299,
+      "image": "https://static.zara.net/assets/public/dab5/022e/844b437abb6b/95d0dbeda9ea/07878566501-e1/07878566501-e1.jpg?ts=1754379998007&w=1125",
+      "imagetwo": "https://static.zara.net/assets/public/722a/a3b5/2f3e4f70a891/1df5ae58fc63/07878566501-e2/07878566501-e2.jpg?ts=1754379996342&w=750",
+      "imagethree": "https://static.zara.net/assets/public/e7e4/361a/739f4b939fd2/1948dc654e0e/07878566501400-p/07878566501400-p.jpg?ts=1753951592337&w=1024",
+      "gender": "kids",
+      "category": "hoodie",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ]
+    },
+    {
+      "id": "19",
+      "description": "Cotton Polo Shirt",
+      "price": 1799,
+      "offerprice": 1599,
+      "image": "https://static.zara.net/assets/public/4f5f/e47c/04004c99bc8a/a4886abfd900/06048404401-e1/06048404401-e1.jpg?ts=1755101516159&w=750",
+      "imagetwo": "https://static.zara.net/assets/public/f9a1/65df/54eb4238b15a/6d94bcae0c29/06048404401-e2/06048404401-e2.jpg?ts=1755101516219&w=750",
+      "imagethree": "https://static.zara.net/assets/public/316c/8062/06e843eeac5e/2c4b1cf8e541/06048404401-a1/06048404401-a1.jpg?ts=1755183696342&w=1125",
+      "gender": "men",
+      "category": "shirt",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XXL"
+      ]
+    },
+    {
+      "id": "20",
+      "description": "Pleated Midi Skirt",
+      "price": 2299,
+      "offerprice": 2099,
+      "image": "https://static.zara.net/assets/public/837b/7498/8d894decaee5/c861cfa0a0f1/05427510800-e2/05427510800-e2.jpg?ts=1756825880250&w=750",
+      "imagetwo": "https://static.zara.net/assets/public/79a4/19be/bdf24778be55/934522942b43/05427510800-e3/05427510800-e3.jpg?ts=1756825881374&w=750",
+      "imagethree": "https://static.zara.net/assets/public/768a/84b5/89e4423b9090/d55e28bf4117/05427510800-p/05427510800-p.jpg?ts=1756890368964&w=1024",
+      "gender": "women",
+      "category": "skirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "21",
+      "description": "Unisex Bomber Jacket",
+      "price": 3299,
+      "offerprice": 2999,
+      "image": "https://static.zara.net/assets/public/52ab/4279/1f4e43518b23/2ac958c95425/04391320400-e1/04391320400-e1.jpg?ts=1756974653414&w=750",
+      "imagetwo": "https://static.zara.net/assets/public/029a/499b/9b38447db81a/8bb514d84cf3/04391320400-e2/04391320400-e2.jpg?ts=1756974653311&w=750",
+      "imagethree": "https://static.zara.net/assets/public/72e1/d59c/4af14a50a917/4641d79dba6d/04391320400-a5/04391320400-a5.jpg?ts=1757327206855&w=750",
+      "gender": "unisex",
+      "category": "jacket",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "id": "22",
+      "description": "Kids Jogger Pants",
+      "price": 1399,
+      "offerprice": 1199,
+      "image": "https://static.zara.net/assets/public/417f/b37d/608c4865b97e/f7b202258bf9/05536475707-e1/05536475707-e1.jpg?ts=1756116508101&w=1024",
+      "imagetwo": "https://static.zara.net/assets/public/0137/15bc/efc54b059e7a/3e1e2a8c633d/05536475707-e2/05536475707-e2.jpg?ts=1756116511196&w=1125",
+      "imagethree": "https://static.zara.net/assets/public/dd5a/8887/61fa4ea9a3d4/ae59d5cd6d44/05536475707-e3/05536475707-e3.jpg?ts=1756116508455&w=750",
+      "gender": "kids",
+      "category": "pants",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "23",
+      "description": "Wool Knit Sweater",
+      "price": 2799,
+      "offerprice": 2499,
+      "image": "https://static.zara.net/assets/public/3d4a/7ade/dda04fc79270/5a63e6024508/02142176711-e1/02142176711-e1.jpg?ts=1755775035411&w=750",
+      "imagetwo": "https://static.zara.net/assets/public/bc16/212d/78034f8eab44/da35c10e8719/02142176711-e3/02142176711-e3.jpg?ts=1755775035783&w=750",
+      "imagethree": "https://static.zara.net/assets/public/22f5/f0b8/5b024cacac2c/a7a5530fe47f/02142176711-p/02142176711-p.jpg?ts=1755872158774&w=1024",
+      "gender": "women",
+      "category": "sweater",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    }
+  ],
+  "cardImages": [
+    {
+      "image": "https://image.hm.com/assets/hm/bd/77/bd77ff1b0af6a7abbae493c89f99b8f6cf1deb67.jpg?imwidth=1260",
+      "text": "knit-wear,cardigans",
+      "id": "6873"
+    },
+    {
+      "image": "https://image.hm.com/assets/hm/67/98/679812aba8e986f761f9e9dffee481cb6e02a416.jpg?imwidth=1260",
+      "text": "classy printed hoodies",
+      "id": "a7e3"
+    },
+    {
+      "image": "https://static.zara.net/assets/public/0bb6/25ef/cdd34ea28af2/f20e2856d572/T9396072364-p/T9396072364-p.jpg?ts=1757068280244&w=1024",
+      "text": "buissness core",
+      "id": "53b0"
+    },
+    {
+      "image": "https://static.zara.net/assets/public/ede6/6f34/9d1d42119156/e2966c4c4e76/06061651926201-a1/06061651926201-a1.jpg?ts=1757066473788&w=1125",
+      "text": "kids collection",
+      "id": "7d54"
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}

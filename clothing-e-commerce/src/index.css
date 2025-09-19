@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+ .button{
+    @apply bg-amber-600 rounded-lg py-2 px-1 text-white font-bold
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;            
+}
+/*
+.liStyle{
+    @apply cursor-pointer text text-gray-600  hover:text-black hover:scale-105 transition-all duration-75 ease-in-out font-light hover:underline
+} */
