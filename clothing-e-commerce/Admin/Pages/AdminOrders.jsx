@@ -71,7 +71,7 @@ const totalPages = Math.ceil(users.length / limit);
 
 
 
-                      <div className="flex justify-center text-[12px]">
+                      {product.status!=="delivered"?(<div className="flex justify-center text-[12px]">
                         {/* Pending Button */}
                         <button
                           onClick={async () => {
@@ -174,7 +174,9 @@ const totalPages = Math.ceil(users.length / limit);
                         >
                           Delivered
                         </button>
-                      </div>
+                      </div>):(<div className="flex justify-center items-center">
+                      <h1 className="bg-green-600 p-1 px-2 text-[10px] text-white font-semibold border-[1px] border-black ">DELIVERED!</h1>
+                      </div>)}
                      
 
 

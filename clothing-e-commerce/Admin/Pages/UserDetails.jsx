@@ -3,7 +3,8 @@ import React, { useEffect, useState } from 'react'
 import Button from '@mui/material/Button';
 import { MdOutlineDeleteOutline } from "react-icons/md";//delete
 import { Link } from 'react-router-dom';
-
+import { confirmAlert } from "react-confirm-alert";
+import "react-confirm-alert/src/react-confirm-alert.css";
 
 
 const UserDetails = () => {
@@ -23,6 +24,33 @@ const UserDetails = () => {
     }
     fetchData()
   },[])
+
+
+
+
+ const handleClick = (item) => {
+  confirmAlert({
+    title: "DELETE USER?",
+    message: "Are you sure to delete this user?",
+    buttons: [
+      {
+        label: "Yes",
+        onClick: () => {
+          axios
+            .delete(`http://localhost:5000/users/${item.id}`)
+            .then(() => {
+              SetUsers((prev) => prev.filter((u) => u.id !== item.id));
+            })
+            .catch((error) => console.error(error));
+        },
+      },
+      {
+        label: "No",
+        
+      },
+    ],
+  });
+};
 
 
 
@@ -77,17 +105,12 @@ const UserDetails = () => {
             className={`rounded-r-md  px-2 p-[1px] ${item.role=="suspended"?"bg-red-300 text-red-800 border-[1px] border-l-0 ":"bg-gray-200 text-red-600 border-l-0 border-[1px]"}`}>
             suspend</button>
             </div>
-           <button onClick={
-            async () => {
-                try {
-                    await axios.delete(`http://localhost:5000/users/${item.id}`);
-                     SetUsers((prev) => prev.filter((u) => u.id !== item.id));
-                     } catch (error) {
-                      console.error(error);}}}
+           <button onClick={()=>handleClick(item)}
               className='p-1 cursor-pointer  hover:bg-red-400 rounded-full transition-all ease-in-out duration-300'>
                                 <Link title='delete user'><MdOutlineDeleteOutline size={15}/></Link>
                                 
            </button>
+           
           </div>
       
         </div>)

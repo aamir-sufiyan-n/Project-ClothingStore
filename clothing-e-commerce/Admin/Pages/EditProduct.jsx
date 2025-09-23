@@ -3,6 +3,8 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import { MdOutlineDeleteOutline } from "react-icons/md";//delete
 import toast from "react-hot-toast";
+import { confirmAlert } from "react-confirm-alert";
+import "react-confirm-alert/src/react-confirm-alert.css";
 
 
 const EditProduct = () => {
@@ -40,6 +42,45 @@ const EditProduct = () => {
       console.error(err);
     }
   };
+
+
+
+
+
+
+
+const handleClick = async () => {
+  confirmAlert({
+    title: "DELETE PRODUCT?",
+    message: "Are you sure to delete this product?",
+    buttons: [
+      {
+        label: "Yes",
+        onClick: async () => {
+          try {
+            await axios.delete(`http://localhost:5000/products/${id}`);
+            toast.success("Product removed");
+            navigate("/dashboard/Products");
+          } catch (error) {
+            console.error(error);
+          }
+        },
+      },
+      {
+        label: "No",
+       
+      },
+    ],
+  });
+};
+
+
+
+
+
+
+
+
 
   return (
     <div className="grid grid-cols-2 p-2 h-screen justify-center ">
@@ -231,6 +272,13 @@ const EditProduct = () => {
 
         <div className="w-full flex p-1 justify-end items-center">
         <button 
+        type="button"
+        onClick={()=>handleClick()}
+        className=" flex gap-1 hover:bg-red-500  p-1  px-2 hover:text-white text-black transition-all ease-in-out duration-250 cursor-pointer hover:scale-105 text-[13px] font-semibold border-black border-[1px]">
+          <MdOutlineDeleteOutline size={16}/> DELETE PRODUCT</button>
+          </div>
+
+          {/* <button 
         onClick={()=>{
           try{
             axios.delete(`http://localhost:5000/products/${id}`)
@@ -242,8 +290,7 @@ const EditProduct = () => {
           }
         }}
         className=" flex gap-1 hover:bg-red-500  p-1  px-2 hover:text-white text-black transition-all ease-in-out duration-250 cursor-pointer hover:scale-105 text-[13px] font-semibold border-black border-[1px]">
-          <MdOutlineDeleteOutline size={16}/> DELETE PRODUCT</button>
-        </div>
+          <MdOutlineDeleteOutline size={16}/> DELETE PRODUCT</button> */}
         </div>
             
           </div>

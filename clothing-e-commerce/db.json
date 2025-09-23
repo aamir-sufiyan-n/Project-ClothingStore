@@ -283,7 +283,7 @@
           "quantity": 1,
           "date": "9/21/2025",
           "time": "5:00:03 PM",
-          "status": "pending"
+          "status": "shipped"
         },
         {
           "id": "13",
@@ -381,7 +381,7 @@
           "quantity": 1,
           "date": "9/22/2025",
           "time": "1:01:43 PM",
-          "status": "shipped"
+          "status": "delivered"
         },
         {
           "id": "2",
@@ -691,7 +691,7 @@
           "quantity": 1,
           "date": "9/22/2025",
           "time": "3:24:32 PM",
-          "status": "pending"
+          "status": "shipped"
         },
         {
           "id": "2",
@@ -713,7 +713,7 @@
           "quantity": 2,
           "date": "9/22/2025",
           "time": "3:24:32 PM",
-          "status": "pending"
+          "status": "shipped"
         },
         {
           "id": "10",
@@ -734,7 +734,7 @@
           "quantity": 1,
           "date": "9/22/2025",
           "time": "3:24:32 PM",
-          "status": "shipped"
+          "status": "delivered"
         },
         {
           "id": "16",
@@ -755,104 +755,7 @@
           "quantity": 2,
           "date": "9/22/2025",
           "time": "3:24:32 PM",
-          "status": "shipped"
-        }
-      ]
-    },
-    {
-      "id": "0ca0",
-      "name": "ausaf",
-      "email": "ausaf@gmail.com",
-      "password": "12345",
-      "role": "user",
-      "cart": [
-        {
-          "id": "4",
-          "description": " printed windbreaker",
-          "price": 2799,
-          "offerprice": 0,
-          "image": "https://image.hm.com/assets/hm/4f/0f/4f0f0a8733810ae317bd52e4dafe6d5a2eb35748.jpg?imwidth=1260",
-          "imagetwo": "https://image.hm.com/assets/hm/8e/17/8e1748f051fb82e2a858e16ac38a69397b438f3e.jpg?imwidth=1260",
-          "imagethree": "https://image.hm.com/assets/hm/4a/73/4a738ccca4097983b6ed9ae0f30b0e957b8afa7e.jpg?imwidth=1260",
-          "gender": "unisex",
-          "category": "jacket",
-          "sizes": [
-            "M",
-            "L",
-            "S"
-          ],
-          "quantity": 1
-        },
-        {
-          "id": "5",
-          "description": "windbreaker",
-          "price": "2999",
-          "offerprice": 0,
-          "image": "https://image.hm.com/assets/hm/e6/b0/e6b0b799748ce1b3f999fe7a836259e594422f27.jpg?imwidth=1260",
-          "imagetwo": "https://image.hm.com/assets/hm/e3/59/e3593edd89fb726a57bf15764e7f20b03eb69a6b.jpg?imwidth=1260",
-          "imagethree": "https://image.hm.com/assets/hm/e6/b0/e6b0b799748ce1b3f999fe7a836259e594422f27.jpg?imwidth=1260",
-          "gender": "unisex",
-          "category": "jacket",
-          "sizes": [
-            "M",
-            "L",
-            "XS",
-            "S"
-          ],
-          "quantity": 1
-        }
-      ],
-      "wishlist": [
-        {
-          "id": "4",
-          "description": " printed windbreaker",
-          "price": 2799,
-          "offerprice": 0,
-          "image": "https://image.hm.com/assets/hm/4f/0f/4f0f0a8733810ae317bd52e4dafe6d5a2eb35748.jpg?imwidth=1260",
-          "imagetwo": "https://image.hm.com/assets/hm/8e/17/8e1748f051fb82e2a858e16ac38a69397b438f3e.jpg?imwidth=1260",
-          "imagethree": "https://image.hm.com/assets/hm/4a/73/4a738ccca4097983b6ed9ae0f30b0e957b8afa7e.jpg?imwidth=1260",
-          "gender": "unisex",
-          "category": "jacket",
-          "sizes": [
-            "M",
-            "L",
-            "S"
-          ]
-        },
-        {
-          "id": "3",
-          "description": "Flared leggings",
-          "price": 2999,
-          "offerprice": 0,
-          "image": "https://image.hm.com/assets/hm/3a/d1/3ad1bae18d45109b2b19159677314bec11b167cd.jpg?imwidth=1260",
-          "imagetwo": "https://image.hm.com/assets/hm/be/d7/bed75b84a05b297c8ca0ffdd603e323825986eba.jpg?imwidth=2160",
-          "imagethree": "https://image.hm.com/assets/hm/95/ea/95eaf8d9c0913d25368d2a2d20703c0efa3d9f4f.jpg?imwidth=1260",
-          "gender": "women",
-          "category": "pants",
-          "sizes": [
-            "M",
-            "L",
-            "XS",
-            "S"
-          ]
-        },
-        {
-          "id": "2",
-          "description": "blue boxy shirt",
-          "price": "1299",
-          "offerprice": 999,
-          "image": "https://image.hm.com/assets/hm/c0/84/c084006c3f13567c8348e3ec9d380de23e9ffb46.jpg?imwidth=1260",
-          "imagetwo": "https://image.hm.com/assets/hm/46/31/463141a531a9d3973c195dbec8db604926a52b18.jpg?imwidth=1260",
-          "imagethree": "https://image.hm.com/assets/hm/1c/8f/1c8fd36b95df8f72f7adf65520aa077c2cfbf343.jpg?imwidth=1260",
-          "title": "A bold, avant-garde boxy-fit shirt in light blue, featuring five asymmetrical sleeves for a statement-making look that blends streetwear edge with runway flair",
-          "category": "shirt",
-          "sizes": [
-            "M",
-            "L",
-            "XL",
-            "S"
-          ],
-          "gender": "men"
+          "status": "delivered"
         }
       ]
     }
@@ -874,25 +777,6 @@
         "L",
         "XL"
       ],
-      "stock": false
-    },
-    {
-      "id": "2",
-      "description": "blue boxy shirt",
-      "price": "1299",
-      "offerprice": 999,
-      "image": "https://image.hm.com/assets/hm/c0/84/c084006c3f13567c8348e3ec9d380de23e9ffb46.jpg?imwidth=1260",
-      "imagetwo": "https://image.hm.com/assets/hm/46/31/463141a531a9d3973c195dbec8db604926a52b18.jpg?imwidth=1260",
-      "imagethree": "https://image.hm.com/assets/hm/1c/8f/1c8fd36b95df8f72f7adf65520aa077c2cfbf343.jpg?imwidth=1260",
-      "title": "A bold, avant-garde boxy-fit shirt in light blue, featuring five asymmetrical sleeves for a statement-making look that blends streetwear edge with runway flair",
-      "category": "shirt",
-      "sizes": [
-        "M",
-        "L",
-        "XL",
-        "S"
-      ],
-      "gender": "men",
       "stock": false
     },
     {
@@ -1002,23 +886,6 @@
       "stock": true
     },
     {
-      "id": "9",
-      "description": "Relaxed Fit T-Shirt",
-      "price": 999,
-      "offerprice": 799,
-      "image": "https://image.hm.com/assets/hm/66/6c/666c07555f5c7df6342efd3e1692b10e4970f0af.jpg?imwidth=1260",
-      "imagetwo": "https://image.hm.com/assets/hm/45/ef/45ef431c7df92122ffdacf160ffd61e4faad1989.jpg?imwidth=1260",
-      "imagethree": "https://image.hm.com/assets/hm/11/4d/114d32f14d3e7ad3a83464580b8b2ed39b9abb27.jpg?imwidth=1260",
-      "gender": "unisex",
-      "category": "t-shirt",
-      "sizes": [
-        "XS",
-        "M",
-        "L"
-      ],
-      "stock": false
-    },
-    {
       "id": "10",
       "description": "Wide-Leg Trousers",
       "price": 2599,
@@ -1086,24 +953,6 @@
         "L",
         "M",
         "XL"
-      ],
-      "stock": true
-    },
-    {
-      "id": "15",
-      "description": "Oversized Graphic T-Shirt",
-      "price": 1299,
-      "offerprice": 999,
-      "image": "https://static.zara.net/assets/public/0e46/d35d/595140d4b23e/332b356eea79/06224353600-e1/06224353600-e1.jpg?ts=1753360048822&w=750",
-      "imagetwo": "https://static.zara.net/assets/public/9db4/a39e/112d4f7fb435/b1c74b8c3047/06224353600-e2/06224353600-e2.jpg?ts=1753360048768&w=750",
-      "imagethree": "https://static.zara.net/assets/public/e384/f42a/21c94c66a62e/331ca0efb52a/06224353600-a4/06224353600-a4.jpg?ts=1753360977093&w=750",
-      "gender": "unisex",
-      "category": "tshirt",
-      "sizes": [
-        "XS",
-        "M",
-        "XL",
-        "XXL"
       ],
       "stock": true
     },
@@ -1196,24 +1045,6 @@
       "stock": true
     },
     {
-      "id": "22",
-      "description": "Kids Jogger Pants",
-      "price": 1399,
-      "offerprice": 1199,
-      "image": "https://static.zara.net/assets/public/417f/b37d/608c4865b97e/f7b202258bf9/05536475707-e1/05536475707-e1.jpg?ts=1756116508101&w=1024",
-      "imagetwo": "https://static.zara.net/assets/public/0137/15bc/efc54b059e7a/3e1e2a8c633d/05536475707-e2/05536475707-e2.jpg?ts=1756116511196&w=1125",
-      "imagethree": "https://static.zara.net/assets/public/dd5a/8887/61fa4ea9a3d4/ae59d5cd6d44/05536475707-e3/05536475707-e3.jpg?ts=1756116508455&w=750",
-      "gender": "kids",
-      "category": "pants",
-      "sizes": [
-        "XS",
-        "S",
-        "M",
-        "L"
-      ],
-      "stock": true
-    },
-    {
       "id": "23",
       "description": "Wool Knit Sweater",
       "price": 2799,
@@ -1253,18 +1084,6 @@
       "imagethree": "https://image.hm.com/assets/hm/01/c8/01c8dc2455e68ef7c657b3b09f14477fbfd7ef8c.jpg?imwidth=1260",
       "category": "shirt",
       "gender": "kids",
-      "offerprice": "",
-      "stock": true
-    },
-    {
-      "id": "9223",
-      "description": "3-pack rings",
-      "price": 799,
-      "image": "https://image.hm.com/assets/hm/94/d6/94d6e9c3d7fb72ea5ef349ffa94c303850fb0bda.jpg?imwidth=1260",
-      "imagetwo": "https://image.hm.com/assets/hm/da/60/da60f91b97f7cdf3b55121192edcce727c758329.jpg?imwidth=2160",
-      "imagethree": "https://image.hm.com/assets/hm/da/60/da60f91b97f7cdf3b55121192edcce727c758329.jpg?imwidth=2160",
-      "category": "ring",
-      "gender": "accessory",
       "offerprice": "",
       "stock": true
     },
