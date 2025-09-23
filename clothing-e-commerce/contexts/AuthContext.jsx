@@ -23,11 +23,12 @@ export const AuthProvider = ({ children }) => {
 }, []);
 
 
+
   const login = (userData) => {
     setUser(userData);
     setIsLoggedIn(true);
     localStorage.setItem("user", JSON.stringify(userData));
-    toast.success("logged in")
+    
   };
 
   const logout = () => {

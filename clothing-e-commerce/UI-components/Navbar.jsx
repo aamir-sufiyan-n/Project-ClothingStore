@@ -25,6 +25,7 @@ import Drawer from "@mui/material/Drawer";
 
 const Navbar = ({ onMenuClick }) => {
 
+  
 
 const [open, setOpen] = useState(false);
 
@@ -52,6 +53,7 @@ const [open, setOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const{wishlist}=useContext(WishlistContext)
   const{CartItem}=useContext(CartContext)
+  
 
 
   
@@ -76,13 +78,13 @@ const [open, setOpen] = useState(false);
           onClick={toggleDrawer(false)}
           onKeyDown={toggleDrawer(false)}
            className='  md:grid transition-all ease-in-out  grid-rows-2 grid-cols-1 rounded-2xl top-[83px] h-screen right-[-8px] ' onMouseLeave={() => { SetOpen(!Open) }}>
-            <div className='bg-gray-200 w-[300px] h-full p-2 '>
+            <div className='bg-gray-100 w-[300px] h-full p-2 '>
               <p>Already have an account?</p><br />
               <p className='font-light text-[15px]'>Sign in for a personalized experience and access to all your benefits and offers.</p>
               <Link to="/Login"><button onClick={() => SetOpen(!Open)} className='bg-amber-500 px-2 cursor-pointer mt-2   '>login</button></Link>
 
             </div>
-            <div className='bg-gray-300 w-[300px] rounded-b-xl h-full p-2'>
+            <div className='bg-gray-200 w-[300px] rounded-b-xl h-full p-2'>
               <p>Dont have an account yet?</p><br />
               <p className='font-light text-[15px]'>sign  in to use all the features and shop from us!</p>
               <Link to="/Signup"><button onClick={() => SetOpen(!Open)} className='bg-amber-500 px-2 cursor-pointer '>Signin</button></Link>
@@ -119,6 +121,8 @@ const [open, setOpen] = useState(false);
             <RiShoppingCartLine />
             </button>
             </Link>
+            
+            
             {(CartItem.length>0)&&(<span className='  text-black relative top-[-2px]   text-[13px]'>\{CartItem.length} </span>)}
           </div>
           <div>
@@ -137,20 +141,6 @@ const [open, setOpen] = useState(false);
           
 
 
-          {/* {Open && (<div className='absolute hidden md:grid transition-all ease-in-out  grid-rows-2 grid-cols-1 rounded-2xl top-[83px] h-screen right-[-8px] ' onMouseLeave={() => { SetOpen(!Open) }}>
-            <div className='bg-gray-200 w-[300px] h-full p-2 '>
-              <p>Already have an account?</p><br />
-              <p className='font-light text-[15px]'>Sign in for a personalized experience and access to all your benefits and offers.</p>
-              <Link to="/Login"><button onClick={() => SetOpen(!Open)} className='bg-amber-500 px-2 cursor-pointer mt-2   '>login</button></Link>
-
-            </div>
-            <div className='bg-gray-300 w-[300px] rounded-b-xl h-full p-2'>
-              <p>Dont have an account yet?</p><br />
-              <p className='font-light text-[15px]'>sign  in to use all the features and shop from us!</p>
-              <Link to="/Signup"><button onClick={() => SetOpen(!Open)} className='bg-amber-500 px-2 cursor-pointer '>Signin</button></Link>
-            </div>
-          </div>)
-          } */}
 
           <button 
             className="md:hidden p-2 rounded-full hover:bg-gray-100"

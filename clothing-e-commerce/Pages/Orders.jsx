@@ -18,7 +18,7 @@ const {user}=useContext(AuthContext)
     FetchData()
 },[user])
 
-console.log(typeof(orders))
+
 if (orders.length === 0) {
     return (
       <>
@@ -69,14 +69,14 @@ if (orders.length === 0) {
                             
                             <li>Quantity: {item.quantity}</li>
                             <li>Total: <span className='font-bold'>{item.quantity*item.price}</span></li>
-                            <li>Date:{item.date}</li>
-                            <li>Time:{item.time}</li>
+                            <li>Date of order:{item.date}</li>
+                            <li>Time of order:{item.time}</li>
                             
 
                         </ul>
                     </div>
                     <div className=''>
-                        <p>Orderstatus: <span className={`${item.status=="pending"&&"text-red-500"} ${item.status=="shipped"&&"text-blue-500"}${item.status=="delivered"&&"text-green-500"}`}>{item.status}</span></p>
+                        <p>Orderstatus: <span className={`${item.status=="pending"&&"text-red-500"} ${item.status=="shipped"&&"text-blue-500"} ${item.status=="delivered"&&"text-green-500"}`}>{item.status}</span></p>
                     </div>
             
                 

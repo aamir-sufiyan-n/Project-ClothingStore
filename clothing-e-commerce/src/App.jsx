@@ -21,6 +21,11 @@ import AdminRoute from '../Protectors/AdminRoutes';
 import AdminDashboard from '../Admin/Pages/Dashboard';
 import UserDetails from '../Admin/Pages/UserDetails';
 import DashboardHome from '../Admin/Pages/DashboardHome';
+import ProductManagemengt from '../Admin/Pages/ProductManagemengt';
+import EditProduct from '../Admin/Pages/EditProduct';
+import AddProduct from '../Admin/Pages/AddProduct';
+import AdminOrders from '../Admin/Pages/AdminOrders';
+
 
 
 function App() {
@@ -46,6 +51,10 @@ function App() {
            <Route path='/dashboard' element={<AdminRoute><AdminDashboard/></AdminRoute>}>
               <Route index element={<DashboardHome />} />   
               <Route path="userdetails" element={<UserDetails/>}/>
+              <Route path="Products" element={<ProductManagemengt/>}/>
+              <Route path="products/:id" element={<EditProduct/>}/>
+              <Route path="add" element={<AddProduct/>}/>
+              <Route path="orders" element={<AdminOrders/>}/>
           </Route>
 
 

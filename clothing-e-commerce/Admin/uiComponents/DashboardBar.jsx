@@ -12,7 +12,14 @@ import Divider from "@mui/material/Divider";
 
 import { SlMenu } from "react-icons/sl";//ham
 import { RxCross1 } from "react-icons/rx";//cross
-import { Link } from "react-router-dom";
+import { FiUser } from "react-icons/fi";//user
+import { IoExitOutline } from "react-icons/io5";//logout
+import { LuLayoutDashboard } from "react-icons/lu";//dashboard
+import { BsBox2 } from "react-icons/bs";//box
+import { LiaShippingFastSolid } from "react-icons/lia";//order
+import { Link, NavLink } from "react-router-dom";
+import { AuthContext } from "../../contexts/AuthContext";
+import { useContext } from "react";
 
 const drawerWidth = 240;
 
@@ -71,6 +78,10 @@ const Drawer = styled(MuiDrawer, {
   flexShrink: 0,
   whiteSpace: "nowrap",
   boxSizing: "border-box",
+  "& .MuiDrawer-paper": {
+    borderRight: "none",        
+    top: 64,          
+  },
   ...(open && {
     ...openedMixin(theme),
     "& .MuiDrawer-paper": openedMixin(theme),
@@ -89,8 +100,8 @@ const DashboardBar = () => {
 
   const handleDrawerOpen = () => setOpen(true);
   const handleDrawerClose = () => setOpen(false);
-
-  const menuItems = ["Inbox", "Starred", "Send", "Drafts", "Trash"];
+  const {logout}=useContext(AuthContext)
+ 
 
   return (
     <Box sx={{ display: "flex" }}>
@@ -106,28 +117,38 @@ const DashboardBar = () => {
             edge="start"
             sx={{ marginRight: 5, ...(open && { display: "none" }) }}
           >
-            {!open&& <SlMenu/>}
+            {!open&& <p className="p-2 cursor-pointer rounded-full cursor pointer hover:bg-amber-700 hover:scale-105 transition-all ease-in-out"><SlMenu/></p>}
           </button>
+          <div className="flex justify-between w-full items-center">
           <Typography variant="h6" noWrap component="div">
             <h1 className="text-[min(3vw,200px)] font-extrabold tracking-wide mx-5 ">MUSE</h1>
           </Typography>
+          <Link title='log out' to={'/login'}><button onClick={logout} className="p-2 cursor-pointer  rounded-full cursor pointer hover:bg-amber-700 hover:scale-105 transition-all ease-in-out"><IoExitOutline size={16} /></button></Link>
+          </div>
         </Toolbar>
       </AppBar>
 
       {/* Drawer */}
-      <Drawer variant="permanent" open={open}>
+      <Drawer variant="permanent" open={open} className="">
         <DrawerHeader>
           <button className="" onClick={handleDrawerClose}>
-            {theme.direction === "rtl" ? <p>one</p> : <RxCross1/>}
+            {theme.direction === "rtl" ?<p>d</p>: <p className="p-2 rounded-full cursor-pointer  cursor pointer hover:bg-gray-300 hover:scale-105 transition-all ease-in-out"><RxCross1/></p>}
           </button>
         </DrawerHeader>
         <Divider />
-        <List>
-           
-            <ul className="text-center ">
-              <Link to={'/dashboard'}><li className="bg-amber-400 p-2">{open?"ONE":"O"}</li></Link>
-              <Link to={"userdetails"}><li className="bg-amber-400 p-2">{open?"USER DETAILS":"O"}</li></Link>
+        <List className=" ">
+           <div className=" ">
+            <ul className="text-center top-0 pt-0 mt-0 ">
+              {/* <Link to={'/dashboard'}><li className="p-3 px-6 hover:bg-gray-200 transition-all ease-in-out duration-150 text-center"><p className="text-center">{open?<p className="flex justify-between items-center gap-2">DASHBOARD<LuLayoutDashboard/></p>:<LuLayoutDashboard/>}</p></li></Link> */}
+              <NavLink to={'/dashboard'}><li className="p-3 px-6 hover:bg-gray-200 transition-all ease-in-out duration-150 text-center"><p className="text-center">{open?<p className="flex justify-between items-center gap-2">DASHBOARD<LuLayoutDashboard/></p>:<LuLayoutDashboard/>}</p></li></NavLink>
+
+
+              <Link to={"userdetails"}><li className=" p-3 px-6 hover:bg-gray-200 transition-all ease-in-out duration-150 text-center"><p className="text-center">{open?<p className="flex justify-between items-center gap-2">USER DETAILS<FiUser/></p>:<FiUser/>}</p></li></Link>
+              <Link to={"products"}><li className=" p-3 px-6 hover:bg-gray-200 transition-all ease-in-out duration-150 text-center"><p className="text-center">{open?<p className="flex justify-between items-center gap-2">PRODUCTS<BsBox2/></p>:<BsBox2/>}</p></li></Link>
+              <Link to={"orders"}><li className=" p-3 px-6 hover:bg-gray-200 transition-all ease-in-out duration-150 text-center"><p className="text-center">{open?<p className="flex justify-between items-center gap-2">ORDERS<LiaShippingFastSolid size={19}/></p>:<LiaShippingFastSolid size={19}/>}</p></li></Link>
+              
             </ul>
+            </div>
             
         </List>
       </Drawer>

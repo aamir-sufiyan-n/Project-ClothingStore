@@ -55,19 +55,27 @@ const Login = () => {
                 );
                 const user=res.data
 
-                if (user.length > 0) {
+                if ((user.length > 0)&&(user[0].role!=="suspended")) {
                   toast.success("Login Successful ");
                   localStorage.setItem("user", JSON.stringify({ ...user[0]}));
-                  
                   login({ ...user[0]});
                   resetForm();
                   console.log(user[0].role)
-                  if(user[0].role=="user")return navigate("/Allproducts")
-                  else return navigate("/dashboard")
-                }
 
+                  if(user[0].role=="user")
+                    return navigate("/Allproducts")
+                  
+                  else return navigate("/dashboard")
+
+                }
+                else if(user[0].role=="suspended"){
+                  toast.error("your account is suspended")
+                  return navigate('/')
+                }
+                else if((user.length <= 0))
+                {
                 toast.error("No account found  Please signup first!");
-                navigate("/signup")
+                navigate("/signup")}
 
               } catch (error) {
                 toast.error("Something went wrong, try again ");

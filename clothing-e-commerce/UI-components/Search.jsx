@@ -54,7 +54,7 @@ useEffect(()=>{
     {filteredProducts.map((p) => (
       <div
         key={p.id}
-        className="flex justify-between m-1 shadow-md hover:border-[1px] p-1"
+        className="flex justify-between m-1 shadow-md hover:border-[1px] hover:scale-[1.01] transition-transform ease-in-out duration-250 p-1"
       >
           <Link to={`/product/${p.id}`}>
                     

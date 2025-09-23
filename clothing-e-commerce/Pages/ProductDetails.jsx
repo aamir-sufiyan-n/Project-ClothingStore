@@ -76,22 +76,36 @@ const ProductDetails = () => {
             
 
             <div className='flex flex-col gap-2'>
-              {(CartItem.find((p)=>p.id===item.id))?
-              (
-              <div className='flex gap-2'>
-                <Link title='view cart' to='/cart'>
-                <button className='border-[1px] px-3 py-1 scale-[min(2vw),100px]  hover:bg-gray-300 cursor-pointer'>VIEW CART</button></Link>
-                <button onClick={()=>removeFromCart(item.id)}className='border-[1px] px-3 py-1 scale-[min(2vw),100px] cursor-pointer hover:bg-red-400' ><MdOutlineDeleteOutline/></button>
-                </div>
-                ):
-              (<button
-              onClick={(e)=>{
-                e.stopPropagation
-                AddToCart(item)
-              }} className='border-[1px] px-3 py-1 scale-[min(2vw),100px] hover:bg-gray-300 cursor-pointer '>ADD TO CART</button>)}
-            
-            
-            <Link to="/checkout"  state={{ product: { ...item, quantity: 1 } }}><button className='border-[1px] px-3 py-1 w-full hover:bg-amber-400'>BUY NOW</button></Link>
+
+
+
+              {item.stock === false ? (
+                      <button
+                        disabled
+                        className="bg-gray-200 text-gray-400 w-full mb-1 border-[1px] cursor-not-allowed"
+                      >
+                        NOT AVAILABLE
+                      </button>
+                    ) : CartItem.find((p) => p.id === item.id) ? (
+                      <Link title="view cart" to="/cart">
+                        <button className="bg-amber-400 p-1 px-3 hover:bg-amber-500 w-full mb-1 border-[1px] cursor-pointer transition-all ease-in-out">
+                          VIEW CART
+                        </button>
+                      </Link>
+                    ) : (
+                      <button
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          AddToCart(item);
+                        }}
+                        className="bg-white p-1 px-3 hover:bg-amber-300 w-full mb-1 border-[1px] cursor-pointer transition-all ease-in-out"
+                      >
+                        ADD TO CART
+                      </button>
+                    )}
+
+                
+            {item.stock === true && <Link to="/checkout"  state={{ product: { ...item, quantity: 1 } }}><button className='border-[1px] px-3 py-1 w-full hover:bg-amber-400'>BUY NOW</button></Link>}
             </div>
             
         </div>

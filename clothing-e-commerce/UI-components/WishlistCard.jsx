@@ -28,7 +28,7 @@ if (wishlist.length === 0) {
       {items.map((item, idx) => (
         <div
           key={idx}
-          className=" overflow-hidden  bg-white hover:shadow-md   hover:border-[1px]"
+          className=" overflow-hidden  bg-white    hover:border-[1px] hover:scale-[1.02] transition-transform ease-in-out duration-250"
         >
           {/* Image + Title Overlay */}
           <div className="relative grid grid-cols-2 overflow-hidden ">
@@ -76,20 +76,32 @@ if (wishlist.length === 0) {
             <p className='text-[min(11px,20px)]'>₹{item.price}/-</p>
             
             {/* <button className='hover:bg-amber-500 w-full mb-1 border-[1px] cursor-pointer transition-all ease-in-out  '>ADD TO CART</button> */}
-            {(CartItem.find((p)=>p.id===item.id))?
-                          (<Link title='view cart' to="/cart">
-                            <button className='bg-amber-400 hover:bg-amber-500 w-full mb-1 border-[1px] cursor-pointer transition-all ease-in-out'>
-                              VIEW CART
-                            </button>
-                          </Link>):
-                          (<Link title='add to cart'>
-                            <button onClick={(e)=>{
-                          e.stopPropagation 
-                          AddToCart(item)}}
-                          className='bg-white hover:bg-amber-300 w-full mb-1 border-[1px] cursor-pointer transition-all ease-in-out'>
-                              ADD TO CART
-                            </button>
-                          </Link>)}
+            
+            
+            {item.stock === false ? (
+                    <button
+                      disabled
+                      className="bg-gray-200 text-gray-400 w-full mb-1 border-[1px] cursor-not-allowed"
+                    >
+                    PRODUCT NOT AVAILABLE
+                    </button>
+                  ) : CartItem.find((p) => p.id === item.id) ? (
+                    <Link title="view cart" to="/cart">
+                      <button className="bg-amber-400 hover:bg-amber-500 w-full mb-1 border-[1px] cursor-pointer transition-all ease-in-out">
+                        VIEW CART
+                      </button>
+                    </Link>
+                  ) : (
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        AddToCart(item);
+                      }}
+                      className="bg-white hover:bg-amber-300 w-full mb-1 border-[1px] cursor-pointer transition-all ease-in-out"
+                    >
+                      ADD TO CART
+                    </button>
+                  )}
           </div>
         </div>
       ))}

@@ -8,7 +8,7 @@ const ProtectedRoutes = ({children}) => {
   if(loading){
     return <div>loading...</div>
   }
-  if(!isLoggedIn){
+  if(!isLoggedIn||user.role=="admin"){
     return <Navigate to='/signup' replace />  
     }
     return children

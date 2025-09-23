@@ -72,9 +72,9 @@ const EmptyCart = async () => {
   try {
     const { data: latestUser } = await axios.get(`http://localhost:5000/users/${user.id}`);
 
-     const orderDate = now.toLocaleDateString(); // e.g. 9/18/2025
-    const orderTime = now.toLocaleTimeString(); // e.g. 12:34:56 PM
-
+     const orderDate = now.toLocaleDateString(); 
+    const orderTime = now.toLocaleTimeString();
+    
    
     const OrderDetails = updatedCart.map(item => ({
       ...item,
@@ -87,6 +87,20 @@ const EmptyCart = async () => {
     await axios.patch(`http://localhost:5000/users/${user.id}`, {
       orders: [...(latestUser.orders || []), ...OrderDetails],
     });
+
+      const totalPrice = updatedCart.reduce((sum, item) => sum + Number(item.price || 0), 0);
+
+    const orderDataEntry = {
+      userId: user.id,
+      total: totalPrice,
+      date: orderDate,
+      time: orderTime,
+    };
+
+    await axios.post("http://localhost:5000/OrderData", orderDataEntry);
+
+
+
   } catch (err) {
     console.error("Error updating cart:", err);
   }
@@ -122,13 +136,7 @@ const EmptyCart = async () => {
   updateCart(updatedCart);
 };
 
-  // const decrementQuantity = (id) => {
-  //   const updatedCart = CartItem.map((item) =>item.id === id ? { ...item, quantity: Number(item.quantity  || 1) - 1 } : item)
-  //   .filter((item) => item.quantity > 0); 
-  //   SetCartItem(updatedCart);
-  //   updateCart(updatedCart);
-   
-  // };
+
 
     const isInCart = (id) => {
   return cart.some((item) => item.id === id);

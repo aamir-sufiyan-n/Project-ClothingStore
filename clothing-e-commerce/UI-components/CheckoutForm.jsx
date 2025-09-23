@@ -14,8 +14,8 @@ const CheckoutForm = ({products="cart"}) => {
   const initialValues = {
     name: user?.name||"",
     phone: "",
-    country:"",
-    state: "",
+    country:"india",
+    state: "kerala",
     district: "",
     address: "",
     payment: "cod",
@@ -69,6 +69,7 @@ const { CartItem } = useContext(CartContext);
 };
 
 const buyNow = async () => {
+  let now = new Date();
   try {
     if (!user) {
       toast.error("Please sign in first!");
@@ -76,11 +77,33 @@ const buyNow = async () => {
     }
 
     
-    const updatedOrders = [...(user.orders || []), singleProduct];
-   await axios.patch(`http://localhost:5000/users/${user.id}`, {
+  const totalPrice = singleProduct.price
+  const newOrder = {
+    
+    total: totalPrice,
+    date: new Date().toLocaleDateString(),
+    time: new Date().toLocaleTimeString(),
+    userId: user.id
+  };
+  await axios.post("http://localhost:5000/OrderData", newOrder);
+
+
+
+
+    const productDetails = {
+      ...singleProduct,
+      date: now.toLocaleDateString(), 
+      time: now.toLocaleTimeString(), 
+      status: "pending", 
+    };
+
+    const updatedOrders = [...(user.orders || []), productDetails];
+
+    await axios.patch(`http://localhost:5000/users/${user.id}`, {
       orders: updatedOrders,
     });
-    console.log("SINGL PRODUCT:",singleProduct,typeof(singleProduct))
+
+    console.log("SINGLE PRODUCT:", singleProduct, typeof singleProduct);
     toast.success("Order placed!");
     navigate("/orders");
   } catch (error) {
@@ -88,6 +111,7 @@ const buyNow = async () => {
     toast.error("Failed to place order");
   }
 };
+
 
   return (
     <>

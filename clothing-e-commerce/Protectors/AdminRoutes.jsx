@@ -8,8 +8,9 @@ const AdminRoute = ({children}) => {
     {
       return <div>...loading</div>
     }
-  if(user.role!=="admin"){
-    return <Navigate to="/" replace />
+    console.log(user)
+  if(user?.role!=="admin"){
+     return <Navigate to="/" replace />
   }
   return children
 }

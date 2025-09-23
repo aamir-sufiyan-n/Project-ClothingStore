@@ -18,6 +18,9 @@ const Signin = () => {
   // const[TheUser,SetTheUser]=useState({})
   const validationSchema = Yup.object({
   name: Yup.string()
+    .trim("name mumst be alphabets")
+    .strict(true)
+    .matches(/^(?!\s*$).+/)
     .min(2, "Name must be at least 2 characters"),
   email: Yup.string()
     .email("Invalid email format")
@@ -41,9 +44,9 @@ const handleSubmit = async (values, { setSubmitting, resetForm }) => {
       role:`${(userData.email=="admin@gmail.com"&& userData.password=="098765")?"admin":"user"}`
     }
     const res = await axios.post("http://localhost:5000/users", UserDataRoles);
-    // console.log("Saved:", res.data);
+    
     toast.success("User saved successfully!");
-    login(UserDataRoles)
+    login(res.data)
     resetForm();
     (UserDataRoles.role=="user")?( navigate("/AllProducts")):(navigate("/dashboard"))
     console.log(UserDataRoles.role)
